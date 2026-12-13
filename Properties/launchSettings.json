@@ -1,0 +1,48 @@
+{
+  "profiles": {
+    "Demo: read samples/demo.pcap": {
+      "commandName": "Project",
+      "commandLineArgs": "read samples/demo.pcap",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Demo mit Details (-v)": {
+      "commandName": "Project",
+      "commandLineArgs": "read samples/demo.pcap -v",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Letzte Anrufe": {
+      "commandName": "Project",
+      "commandLineArgs": "calls",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Statistik": {
+      "commandName": "Project",
+      "commandLineArgs": "stats",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "CSV-Export": {
+      "commandName": "Project",
+      "commandLineArgs": "export",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Netzwerkkarten anzeigen": {
+      "commandName": "Project",
+      "commandLineArgs": "list",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Live mitschneiden": {
+      "commandName": "Project",
+      "commandLineArgs": "capture",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Live mitschneiden mit Details (-v)": {
+      "commandName": "Project",
+      "commandLineArgs": "capture -v",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Hilfe": {
+      "commandName": "Project",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}
